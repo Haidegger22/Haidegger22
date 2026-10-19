@@ -14,6 +14,7 @@ Embedded-systems engineer from Russia 🇷🇺. I work with ARM single-board com
 ## 🟠 Orange Pi
 
 - **[orangepi-zero3w-gpu-pcie](https://github.com/Haidegger22/orangepi-zero3w-gpu-pcie)** — OpenGL ES 3.2 + Vulkan 1.3 + PCIe 3.0 working on the Allwinner A733
+- **[opi-zero3w-gpu-tuning](https://github.com/Haidegger22/opi-zero3w-gpu-tuning)** — PRIME-патч `pvrsrvkm`, оверлеи частот (DSU 1027 / GPU 1104 МГц) и проверка «GPU или CPU» по факту
 - **[orangepi4pro-nvme-boot-no-sd](https://github.com/Haidegger22/orangepi4pro-nvme-boot-no-sd)** — Orange Pi 4 Pro booting entirely from NVMe with no SD card (patched U-Boot)
 - **[opi-zero3w-m5hub](https://github.com/Haidegger22/opi-zero3w-m5hub)** — Zero 3W + M5Stack PaHub: joystick, scroll unit and CardKB as a portable input hub
 - **[orangepi-zero3w-gpu-npu-vpu-debian11](https://github.com/Haidegger22/orangepi-zero3w-gpu-npu-vpu-debian11)** — GPU / VPU / NPU enablement on Debian 11
